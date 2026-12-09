@@ -1,7 +1,7 @@
 (defsystem "rag-backend-splade"
   :version "0.1.0"
   :description "Sparse term-weight store + encoder for rag-protocol (SPLADE-shaped)"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("rag-protocol")
   :serial t
